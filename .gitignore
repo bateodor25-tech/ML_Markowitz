@@ -1,0 +1,13 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Produced by the notebooks (SimFin and Yahoo data must not be redistributed)
+/data/
+/outputs/
