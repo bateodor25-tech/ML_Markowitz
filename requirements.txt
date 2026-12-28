@@ -1,0 +1,14 @@
+# pandas 3 changes pct_change() (no forward fill) and drops the "Q" alias that
+# the notebooks rely on.
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.15.3
+scikit-learn==1.7.2
+xgboost>=3.0,<4
+matplotlib>=3.10,<4
+
+# Data download (notebook 01)
+simfin>=1.0,<2
+yfinance>=1.2,<2
+
+jupyter>=1.1,<2
